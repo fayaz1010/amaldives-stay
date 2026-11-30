@@ -1,4 +1,3 @@
-
 'use client';
 
 import { Suspense, useEffect, useState } from 'react';
@@ -555,7 +554,7 @@ export default function ClaimPage() {
       <div className="w-full max-w-md">
         <h1 className="text-center text-2xl font-bold text-gray-900">Get your guesthouse on Vayves</h1>
         <p className="mt-1 mb-4 text-center text-sm text-gray-600">
-          Bookings, front desk and channel sync for Maldivian guesthouses.
+          Bookings, front desk and two-way channel sync for Maldivian guesthouses. Start a 30-day free trial yourself, or claim your listing if you already appear on amaldives.com.
         </p>
         <TrialCta />
         <div className="mt-6 flex items-center gap-3 text-xs text-gray-500">
