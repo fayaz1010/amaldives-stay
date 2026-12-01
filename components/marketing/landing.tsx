@@ -91,6 +91,7 @@ export function MarketingLanding(props: LandingProps) {
           </Link>
           <nav className="flex items-center gap-4 text-sm">
             <Link href="/for-guesthouses" className="hidden text-gray-600 hover:text-cyan-700 sm:inline">Product</Link>
+            <Link href="/pricing" className="hidden text-gray-600 hover:text-cyan-700 sm:inline">Pricing</Link>
             <Link href="/auth/signin" className="text-gray-600 hover:text-cyan-700">Sign in</Link>
             <Link href="/claim" className="rounded-lg bg-cyan-600 px-4 py-2 font-semibold text-white hover:bg-cyan-700">Start free</Link>
           </nav>

@@ -10,6 +10,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: '/maldives', priority: 0.9, freq: 'weekly' },
     { path: '/mira-tax', priority: 0.9, freq: 'weekly' },
     { path: '/free', priority: 0.8, freq: 'weekly' },
+    { path: '/pricing', priority: 0.9, freq: 'weekly' },
     { path: '/little-hotelier-alternative', priority: 0.8, freq: 'weekly' },
     { path: '/channel-manager', priority: 0.8, freq: 'weekly' },
     { path: '/solutions/maldives-guesthouses', priority: 0.9, freq: 'weekly' },
