@@ -21,6 +21,7 @@ import {
   CheckCircle,
 } from 'lucide-react';
 import Link from 'next/link';
+import { PRICING_PLANS } from '@/lib/pricing-data';
 
 export function WelcomePage() {
   const features = [
@@ -61,54 +62,7 @@ export function WelcomePage() {
     },
   ];
 
-  const plans = [
-    {
-      name: 'Growth',
-      price: '$19',
-      period: '/month',
-      description: 'For growing guesthouses',
-      features: [
-        'Try free for 30 days',
-        'Channel manager sync',
-        'SMS notifications',
-        'Advanced analytics',
-        'Custom domain',
-        'Priority support',
-        '10% fee on amaldives.com bookings',
-      ],
-      badge: 'Most Popular',
-    },
-    {
-      name: 'Business',
-      price: '$49',
-      period: '/month',
-      description: 'For established operators',
-      features: [
-        'Try free for 30 days',
-        'Everything in Growth',
-        'Multi-property',
-        'White-label',
-        'Revenue reports',
-        'API access',
-        '24/7 phone support',
-      ],
-      badge: null,
-    },
-    {
-      name: 'Channel Plus',
-      price: '$79',
-      period: '/month',
-      description: 'Maximum automation',
-      features: [
-        'Try free for 30 days',
-        'Everything in Business',
-        'Priority channel sync',
-        'Stripe direct payouts',
-        'Dedicated support',
-      ],
-      badge: null,
-    },
-  ];
+  const plans = PRICING_PLANS;
 
   const steps = [
     {
@@ -146,7 +100,7 @@ export function WelcomePage() {
               <Link href="#how-it-works" className="text-gray-600 hover:text-gray-900 transition-colors text-sm font-medium">
                 How it works
               </Link>
-              <Link href="#pricing" className="text-gray-600 hover:text-gray-900 transition-colors text-sm font-medium">
+              <Link href="/pricing" className="text-gray-600 hover:text-gray-900 transition-colors text-sm font-medium">
                 Pricing
               </Link>
               <Link href="/blog" className="text-gray-600 hover:text-gray-900 transition-colors text-sm font-medium">
@@ -461,6 +415,9 @@ export function WelcomePage() {
               </Link>
               <Link href="/channel-manager" className="text-gray-600 hover:text-gray-900 transition-colors">
                 Channel Manager
+              </Link>
+              <Link href="/pricing" className="text-gray-600 hover:text-gray-900 transition-colors">
+                Pricing
               </Link>
               <Link href="/blog" className="text-gray-600 hover:text-gray-900 transition-colors">
                 Blog
