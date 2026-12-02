@@ -59,7 +59,7 @@ export default function PricingPage() {
             Simple, Transparent Pricing
           </h1>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto font-light leading-relaxed">
-            Start with a 30-day free trial. No setup fees. Cancel anytime.
+            Start with a 30-day free trial. Card required. Cancel anytime.
           </p>
         </div>
       </section>
@@ -131,19 +131,19 @@ export default function PricingPage() {
             <div>
               <h3 className="text-lg font-semibold text-gray-900 mb-2">Can I switch plans later?</h3>
               <p className="text-gray-700 leading-relaxed">
-                Absolutely. You can upgrade or downgrade your plan at any time from your billing settings. Changes take effect at the start of your next billing cycle.
+                Yes. You can change plan from your billing settings.
               </p>
             </div>
             <div>
               <h3 className="text-lg font-semibold text-gray-900 mb-2">What payment methods do you accept?</h3>
               <p className="text-gray-700 leading-relaxed">
-                We accept all major credit and debit cards through Stripe. For multi-property accounts or annual billing, contact us for additional payment options.
+                Subscriptions are paid by credit or debit card through Stripe.
               </p>
             </div>
             <div>
               <h3 className="text-lg font-semibold text-gray-900 mb-2">What's included in the channel manager sync?</h3>
               <p className="text-gray-700 leading-relaxed">
-                All plans include two-way iCal sync with Booking.com, Airbnb, Agoda, and other OTAs. Availability updates every 5 minutes. Channel Plus gets priority sync and faster support for channel issues.
+                All plans include two-way iCal sync with Booking.com, Airbnb and other OTAs, every 5 minutes. Channel Plus adds priority channel sync.
               </p>
             </div>
             <div>
@@ -155,7 +155,7 @@ export default function PricingPage() {
             <div>
               <h3 className="text-lg font-semibold text-gray-900 mb-2">Can I cancel anytime?</h3>
               <p className="text-gray-700 leading-relaxed">
-                Yes. Cancel from your billing settings at any time. You'll retain access through the end of your current billing period. No cancellation fees.
+                Yes. Cancel from your billing settings at any time. Cancel before the trial ends to avoid the monthly subscription.
               </p>
             </div>
           </div>
@@ -169,7 +169,7 @@ export default function PricingPage() {
             Ready to get started?
           </h2>
           <p className="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
-            Join hundreds of guesthouses and small hotels already running on Vayves.
+            Try every feature of your plan free for 30 days.
           </p>
           <Link href="/claim">
             <Button size="lg" className="bg-gray-900 hover:bg-gray-800 text-white px-10 py-6 text-base font-medium h-auto rounded-lg">
@@ -177,7 +177,7 @@ export default function PricingPage() {
             </Button>
           </Link>
           <p className="text-sm text-gray-500 mt-6">
-            No credit card required for the trial. Cancel anytime.
+            Card required at signup; no charge for 30 days. Cancel anytime.
           </p>
         </div>
       </section>
